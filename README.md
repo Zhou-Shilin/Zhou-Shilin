@@ -1,5 +1,5 @@
-# Hi 👋, I'm Zhou-Shilin (BaimoQilin)
-### A 15-yo student interested in programming and LLMs.
+# Hi 👋, I'm Zhou-Shilin (IvoryKirin, previously BaimoQilin)
+### A 16-yo student interested in agentic coding and ML.
 
 📍 Suzhou | 🤖 Polyagentmorous builder
 
@@ -12,7 +12,7 @@
 ![CLI](https://img.shields.io/badge/-CLI-000000?style=flat-square&logo=gnu-bash&logoColor=white)
 ![Web](https://img.shields.io/badge/-Web-4285F4?style=flat-square&logo=google-chrome&logoColor=white)
 
-- 📝 Here's my website for further information: [https://baimoqilin.com](https://baimoqilin.com)
+- 📝 Here's my website for further information: [https://ivorykirin.com](https://ivorykirin.com)
 
 - 📫 How to reach me **baimoqilin@gmail.com**
 
@@ -31,8 +31,8 @@
 - 📚 **[mcp-server-minecraft-mod-devdoc](https://github.com/Zhou-Shilin/mcp-server-minecraft-mod-devdoc)** - An MCP server for browsing Minecraft modding docs (currently NeoForge), designed to be extensible (e.g., Fabric).
 
 ### Connect
-[![Website](https://img.shields.io/badge/-baimoqilin.com-000000?style=flat-square&logo=google-chrome&logoColor=white)](https://baimoqilin.com)
-[![Blog](https://img.shields.io/badge/-cynia.baimoqilin.com-FF5722?style=flat-square&logo=markdown&logoColor=white)](https://cynia.baimoqilin.com)
+[![Website](https://img.shields.io/badge/-ivorykirin.com-000000?style=flat-square&logo=google-chrome&logoColor=white)](https://ivorykirin.com)
+[![Blog](https://img.shields.io/badge/-cynia.ivorykirin.com-FF5722?style=flat-square&logo=markdown&logoColor=white)](https://cynia.ivorykirin.com)
 [![X](https://img.shields.io/badge/-@BaimoQilin-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/BaimoQilin)
 [![QQ](https://img.shields.io/badge/-QQ-12B7F5?style=flat-square&logo=tencentqq&logoColor=white)](https://qm.qq.com/q/wzVBGNsX8Q)
 [![Discord](https://img.shields.io/badge/-baimoqilin-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/baimoqilin)
