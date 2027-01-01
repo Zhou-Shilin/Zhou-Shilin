@@ -21,6 +21,7 @@
 ### Projects
 
 *Actively updating*
+- 🧪 **[Calcemtry](https://calcemtry.com)** - Chemistry calculator with 100k+ reactions supported.
 - 🌪️ **[Aether](https://github.com/Zhou-Shilin/Aether)** - A stunning, localized, general-purpose AI Agent for Android.
 
 *Not actively updating*
